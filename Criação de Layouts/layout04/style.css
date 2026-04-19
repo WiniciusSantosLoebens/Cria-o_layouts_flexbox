@@ -1,0 +1,82 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+
+body { background-color: #000; color: #fff; padding: 40px; }
+
+.container { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 60px; }
+
+.section-title { font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+
+
+.movie-row {
+    display: flex;
+    gap: 30px;
+    padding-left: 40px; 
+}
+
+.movie-card {
+    position: relative;
+    flex: 1;
+    min-width: 160px;
+    height: 240px;
+    margin-left: 15px;
+}
+
+.rank-number {
+    position: absolute;
+    left: -25px;
+    bottom: -10px;
+    font-size: 120px;
+    font-weight: 900;
+    line-height: 1;
+    color: #000;
+    -webkit-text-stroke: 2px #555; 
+    z-index: 3;
+}
+
+.poster-slot {
+    width: 100%;
+    height: 100%;
+    background-color: #333;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    position: relative;
+    z-index: 1;
+    border: 1px solid #444; 
+}
+
+.reasons-grid {
+    display: flex;
+    gap: 15px;
+}
+
+.reason-card {
+    flex: 1;
+    background: linear-gradient(135deg, #19223d 0%, #210e17 100%);
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 280px;
+    border: 1px solid #333; 
+}
+
+.reason-card h3 { font-size: 20px; margin-bottom: 15px; }
+
+.reason-card p { font-size: 14px; color: #ccc; line-height: 1.4; }
+
+.icon-slot {
+    align-self: flex-end;
+    font-size: 40px;
+    margin-top: 20px;
+    background: rgba(255,255,255,0.05);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}

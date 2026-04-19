@@ -1,0 +1,71 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+
+body { background-color: #ffffff; padding: 40px; }
+
+.feed-g1 {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.noticia-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.noticia-foto {
+    width: 280px;
+    height: 158px;
+    background-color: #333333;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0; 
+    border: 2px solid green; 
+}
+
+.noticia-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    border: 1px solid orange; 
+    padding: 5px;
+}
+
+
+.chapeu {
+    color: #06aa48;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: lowercase;
+}
+
+.titulo {
+    color: #06aa48;
+    font-size: 24px;
+    line-height: 1.1;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.titulo:hover {
+    text-decoration: underline;
+}
+
+.resumo {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.publicado {
+    color: #888888;
+    font-size: 12px;
+    margin-top: auto; 
+}
